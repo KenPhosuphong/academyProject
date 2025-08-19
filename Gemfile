@@ -52,6 +52,19 @@ group :development, :test do
 
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
+
+  gem "rspec-rails"
+  gem "dotenv-rails"
+  gem "simplecov"
+  gem "webdrivers", require: false
+
+
+  gem "cucumber-rails", require: false
+  gem "database_cleaner-active_record"
+  gem "factory_bot_rails"
+  gem "rails-controller-testing"
+
+
 end
 
 group :development do
